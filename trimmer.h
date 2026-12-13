@@ -1,0 +1,2 @@
+void    trim(char *untrimmed);
+
